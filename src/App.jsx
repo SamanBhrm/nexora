@@ -4,10 +4,11 @@ import Shop from "./Page/Shop.jsx";
 import Categories from "./Page/Categories.jsx";
 import Wishlist from "./Page/Wishlist.jsx";
 import Cart from "./Page/Cart.jsx";
-import Admin from "./Page/Admin";
 import ProductDetails from "./Page/ProductDetails.jsx";
 import Footer from "./Components/Footer.jsx";
 import Navbar from "./Components/Navbar.jsx";
+import Login from "./Page/Login.jsx";
+import Register from "./Page/Register.jsx";
 
 function AppContent() {
   const location = useLocation();
@@ -24,7 +25,8 @@ function AppContent() {
         <Route path="/wishlist" element={<Wishlist />} />
         <Route path="/cart" element={<Cart />} />
         <Route path="/product/:id"element={<ProductDetails />}/>
-        <Route path="/admin" element={<Admin />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
       </Routes>
 
       {!isAdmin && <Footer />}

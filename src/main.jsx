@@ -4,13 +4,16 @@ import App from "./App.jsx";
 import "./index.css";
 import { ProductProvider } from "./Context/ProductContext.jsx";
 import { CartProvider } from "./Context/CartContext.jsx";
+import { AuthProvider } from "./Context/AuthContext.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <CartProvider>
-      <ProductProvider>
-        <App />
-      </ProductProvider>
-    </CartProvider>
+    <AuthProvider>
+      <CartProvider>
+        <ProductProvider>
+          <App />
+        </ProductProvider>
+      </CartProvider>
+    </AuthProvider>
   </StrictMode>
 );
