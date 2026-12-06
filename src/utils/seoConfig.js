@@ -2,7 +2,7 @@
 export const SITE_NAME = "NEXORA";
 
 export const SITE_URL =
-  "https://nexora-fdk49usta-saman-7b09.vercel.app";
+  "https://nexora-tawny-two.vercel.app";
 
 export const DEFAULT_TITLE =
   "NEXORA | Shop Laptops, Smartphones & Tech";
