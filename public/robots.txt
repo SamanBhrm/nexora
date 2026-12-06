@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexora-fdk49usta-saman-7b09.vercel.app/sitemap.xml

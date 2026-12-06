@@ -8,6 +8,8 @@ const Cart = () => {
       <SEO
         title="Shopping Cart"
         description="Review your shopping cart and manage your selected technology products at NEXORA."
+        canonical="/cart"
+        noIndex={true}
       />
 
       <main className="min-h-screen bg-white dark:bg-zinc-950 transition-colors">
@@ -18,4 +20,4 @@ const Cart = () => {
   );
 };
 
-export default Cart
+export default Cart;
