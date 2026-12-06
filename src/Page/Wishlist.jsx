@@ -1,10 +1,18 @@
 import WishlistProducts from "../Components/Wishlist/WishlistProducts";
+import SEO from "../Components/SEO/SEO.jsx";
 
 const Wishlist = () => {
   return (
-    <main className="min-h-screen bg-white transition-colors dark:bg-zinc-950">
-      <WishlistProducts />
-    </main>
+    <>
+      <SEO
+        title="My Wishlist"
+        description="View and manage your favorite technology products in your NEXORA wishlist."
+      />
+
+      <main className="min-h-screen bg-white transition-colors dark:bg-zinc-950">
+        <WishlistProducts />
+      </main>
+    </>
   );
 };
 

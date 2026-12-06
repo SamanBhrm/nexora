@@ -112,8 +112,13 @@ const CategoriesHome = () => {
 
               <div
                 key={category.id}
-                className="group relative isolate min-h-[350px] sm:min-h-[390px] overflow-hidden rounded-3xl border border-zinc-300 bg-white p-6 sm:p-7 transition-all duration-500 hover:-translate-y-2 hover:border-yellow-500/50 hover:shadow-[0_15px_50px_rgba(234,179,8,0.12)] dark:border-white/10 dark:bg-[#111111]"
-              >
+className="group relative isolate flex min-w-0
+ flex-col overflow-hidden rounded-3xl border
+  border-zinc-300 bg-white p-5 sm:min-h-[390px]
+   sm:p-7 transition-all duration-500 hover:-translate-y-2
+    hover:border-yellow-500/50 
+    hover:shadow-[0_15px_50px_rgba(234,179,8,0.12)] 
+dark:border-white/10 dark:bg-[#111111]">
 
                 <div className="absolute -bottom-20 -right-20 -z-10 h-64 w-64 rounded-full bg-yellow-500/10 blur-3xl transition-all duration-500 group-hover:bg-yellow-500/25" />
 
@@ -143,25 +148,28 @@ const CategoriesHome = () => {
                 </div>
 
               
+<div className="mt-7 min-w-0 flex-1">
 
-                <div className="mt-7">
+  <h3 className="break-words text-xl sm:text-2xl font-bold transition-colors group-hover:text-yellow-600 dark:group-hover:text-yellow-500">
+    {category.title}
+  </h3>
 
-                  <h3 className="text-xl sm:text-2xl font-bold transition-colors group-hover:text-yellow-600 dark:group-hover:text-yellow-500">
-                    {category.title}
-                  </h3>
+  <p className="mt-3 break-words text-sm leading-6 text-zinc-500 dark:text-zinc-400">
+    {category.description}
+  </p>
 
-                  <p className="mt-3 text-sm leading-6 text-zinc-500 dark:text-zinc-400">
-                    {category.description}
-                  </p>
-
-                </div>
-
+</div>
                 
 
                 <button
                   type="button"
                   onClick={() => handleCategoryClick(category)}
-                  className="mt-8 inline-flex items-center gap-3 rounded-full border border-zinc-300 bg-zinc-100 px-5 py-2.5 text-sm font-semibold transition-all duration-300 hover:border-yellow-500 hover:bg-yellow-500 hover:text-black dark:border-white/10 dark:bg-white/5"
+              className="mt-6 inline-flex max-w-full w-fit shrink-0 
+              items-center justify-center gap-2 whitespace-nowrap
+               rounded-full border border-zinc-300 bg-zinc-100 px-4
+                sm:px-5 py-2.5 text-sm font-semibold transition-all
+                 duration-300 hover:border-yellow-500 hover:bg-yellow-500 
+              hover:text-black dark:border-white/10 dark:bg-white/5"
                 >
                   Shop Now
                   <ArrowUpRight size={16} />

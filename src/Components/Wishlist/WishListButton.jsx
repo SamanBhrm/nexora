@@ -1,18 +1,27 @@
+
 import { Heart } from "lucide-react";
 import { useContext } from "react";
+import { useNavigate } from "react-router-dom";
 import { ProductContext } from "../../Context/ProductContext";
 
 const WishlistButton = ({ product }) => {
+  const navigate = useNavigate();
 
   const {
+    currentUser,
     addToWishlist,
     removeFromWishlist,
-    isInWishlist
+    isInWishlist,
   } = useContext(ProductContext);
 
   const isFavorite = isInWishlist(product.id);
 
   const handleWishlist = () => {
+    if (!currentUser) {
+      navigate("/login");
+      return;
+    }
+
     if (isFavorite) {
       removeFromWishlist(product.id);
     } else {
@@ -22,6 +31,7 @@ const WishlistButton = ({ product }) => {
 
   return (
     <button
+      type="button"
       onClick={handleWishlist}
       aria-label="Toggle wishlist"
       className="rounded-full p-2 transition hover:scale-110"
@@ -31,7 +41,7 @@ const WishlistButton = ({ product }) => {
         className={
           isFavorite
             ? "fill-red-500 text-red-500"
-            : "text-gray-500 hover:text-red-500 fill-gray-200"
+            : "fill-gray-200 text-gray-500 hover:text-red-500"
         }
       />
     </button>

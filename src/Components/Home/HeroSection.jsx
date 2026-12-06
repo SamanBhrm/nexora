@@ -1,17 +1,13 @@
 import laptop from "../../assets/bg1.png";
-import { Link } from "react-router-dom";
 import laptop2 from "../../assets/nbg1.png";
-
-
+import { Link } from "react-router-dom";
 
 const HeroSection = () => {
   return (
     <section className="min-h-[600px] bg-gray-100 text-zinc-900 transition-colors duration-500 dark:bg-[#080808] dark:text-white">
-
       <div className="mx-auto flex max-w-7xl flex-col-reverse items-center justify-between gap-10 px-6 py-16 md:flex-row">
 
         <div className="w-full space-y-6 md:w-1/2">
-
           <h4 className="text-xs font-semibold tracking-[0.3em] text-yellow-600 dark:text-yellow-500">
             PREMIUM TECH STORE
           </h4>
@@ -34,23 +30,28 @@ const HeroSection = () => {
           >
             Explore Products
           </Link>
-
         </div>
 
         <div className="flex w-full items-center justify-center md:w-1/2">
-
           <img
             src={laptop}
             alt="Premium Laptop"
-            className="block w-full max-w-[600px] object-contain dark:hidden"
+            width="600"
+            height="400"
+            fetchPriority="high"
+            decoding="async"
+            className="block h-auto w-full max-w-[600px] object-contain dark:hidden"
           />
 
           <img
             src={laptop2}
             alt="Premium Laptop"
-            className="hidden w-full max-w-[600px] object-contain dark:block dark:mix-blend-screen"
+            width="600"
+            height="400"
+            fetchPriority="high"
+            decoding="async"
+            className="hidden h-auto w-full max-w-[600px] object-contain dark:block dark:mix-blend-screen"
           />
-
         </div>
 
       </div>

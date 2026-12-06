@@ -1,12 +1,20 @@
 import CartHeader from "../Components/Cart/CartHeader";
 import CartContent from "../Components/Cart/CartContent";
+import SEO from "../Components/SEO/SEO.jsx";
 
 const Cart = () => {
   return (
-    <main className="min-h-screen bg-white dark:bg-zinc-950 transition-colors">
-      <CartHeader />
-      <CartContent />
-    </main>
+    <>
+      <SEO
+        title="Shopping Cart"
+        description="Review your shopping cart and manage your selected technology products at NEXORA."
+      />
+
+      <main className="min-h-screen bg-white dark:bg-zinc-950 transition-colors">
+        <CartHeader />
+        <CartContent />
+      </main>
+    </>
   );
 };
 
